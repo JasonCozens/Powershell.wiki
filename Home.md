@@ -1,7 +1,7 @@
 ## Outline of Couse
 
-* Quick Start 10 Useful Commands
-* Intoduction
+* 01. Quick Start 10 Useful Commands
+* 02. Foundations
   * Approved Verbs
 * Pipelines
 * Functions
