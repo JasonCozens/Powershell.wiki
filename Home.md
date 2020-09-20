@@ -3,10 +3,10 @@
 * '01. Quick Start 10 Useful Commands
 * '02. Foundations
   * Approved Verbs
-* Pipelines
+* '03. Pipes
 * Functions
 * Cmdlets
 * Scripts
 * Testing
-* Modules
+* '12. Modules
 * Concurrency
