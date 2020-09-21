@@ -6,12 +6,14 @@ toward writing modules using Pester the powershell test framework.
 
 * '01. Quick Start 10 Useful Commands
 * '02. Foundations
-  * Approved Verbs
 * '03. Pipes
 * '04. Scripts
 * '05. Functions
 * '06. Cmdlets
-* '07. Installing Modules
+* '07. Data Structures
+* '08. Installing Modules
+* '09. Remoting
+* '10. Working with .NET
 * '11. Pester
 * '12. Modules
 * Concurrency
