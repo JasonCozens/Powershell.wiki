@@ -25,3 +25,4 @@ toward writing modules using Pester the powershell test framework.
 * '11. Pester
 * '12. Modules
 * Concurrency
+* Coding for Change
