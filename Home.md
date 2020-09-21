@@ -8,9 +8,10 @@ toward writing modules using Pester the powershell test framework.
 * '02. Foundations
   * Approved Verbs
 * '03. Pipes
-* Functions
-* Cmdlets
-* Scripts
-* Testing
+* '04. Scripts
+* '05. Functions
+* '06. Cmdlets
+* '07. Installing Modules
+* '11. Pester
 * '12. Modules
 * Concurrency
