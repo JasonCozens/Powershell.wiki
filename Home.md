@@ -1,3 +1,11 @@
+# PowerShell
+
+This is the first version of the PowerShell course.
+It is possible the content may move to [GitBook](https://docs.gitbook.com/).
+GitBook is being investigated at the moment.
+
+Any code for the course will be available in this GitHub project.
+
 ## Outline of Couse
 
 The course starts with the everyday basics, getting around, examining content, filtering and sorting, then
