@@ -24,5 +24,6 @@ toward writing modules using Pester the powershell test framework.
 * '10. Working with .NET
 * '11. Pester
 * '12. Modules
+* '99. Useful Tips
 * Concurrency
 * Coding for Change
