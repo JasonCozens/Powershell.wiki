@@ -1,3 +1,3 @@
 Page footer.
 
-[Home](..)
+[Home](.)
